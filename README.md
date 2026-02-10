@@ -1,4 +1,4 @@
-# InfoViz-25W
+# InfoViz-25W, Group Assignment 2
 
 ## Project links
 
@@ -37,4 +37,5 @@ Interactive filters located on the left panel allow users to dynamically select:
 - Gender
 
 Together, these coordinated views support temporal, spatial, demographic and behavioural analysis of road casualty patterns, enabling evidence-based exploration of traffic safety risks.
+
 
