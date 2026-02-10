@@ -1,5 +1,15 @@
 # InfoViz-25W
 
+## Project links
+
+- Demonstration page:  
+  [https://valentin-tian.github.io/tuw-ds-ws2025-infoviz-a3-d3](https://valentin-tian.github.io/tuw-ds-ws2025-infoviz-g2-iv/)
+
+- Source code repository:  
+  [https://github.com/valentin-tian/tuw-ds-ws2025-infoviz-a3-d3](https://github.com/valentin-tian/tuw-ds-ws2025-infoviz-g2-iv)
+
+---
+
 ## Visualization
 
 The dashboard provides an interactive analytical overview of road casualties in Great Britain for the selected comparison years (e.g., 2024 vs 2023), supporting multi-dimensional exploration of accident severity, participant characteristics and geographic distribution.
@@ -27,3 +37,4 @@ Interactive filters located on the left panel allow users to dynamically select:
 - Gender
 
 Together, these coordinated views support temporal, spatial, demographic and behavioural analysis of road casualty patterns, enabling evidence-based exploration of traffic safety risks.
+
